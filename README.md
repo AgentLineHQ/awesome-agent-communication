@@ -76,6 +76,7 @@
 | Platform | Description | Pricing |
 |----------|-------------|---------|
 | [OpenClaw](https://github.com/openclaw/openclaw) | Self-hosted agent runtime across WhatsApp, Telegram, Slack, Discord, Signal. 5,700+ community skills. 188k GitHub stars. | Free (OSS) |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Self-hosted control plane (Apache-2.0) that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster and gives a team one place to talk to them from Slack, Teams, Telegram, Discord, or email. | Free (OSS) |
 | [Hermes Agent](https://github.com/nousresearch/hermes-agent) | Nous Research's agent with native WhatsApp, Telegram, and webhook connectivity. Persistent memory, skills system, cron scheduler. | Free (OSS) |
 | [Meta AI](https://meta.ai) | Llama-powered AI built into WhatsApp, Messenger, and Instagram. Native platform integration. | Free |
 | [Coze](https://coze.com) | ByteDance's agent builder. Deploy to Telegram, Discord, Slack, web widgets. Visual workflow builder. | Free / Paid |
