@@ -53,6 +53,7 @@
 | [HeyGen](https://heygen.com) | AI avatars with voice. Real-time interactive streaming. | From $24/mo |
 | [Deepgram](https://deepgram.com) | STT and TTS APIs. Sub-300ms latency. Nova-3 model for real-time. | Usage-based |
 | [AssemblyAI](https://assemblyai.com) | STT with diarization, sentiment analysis, entity detection, summarization. | Usage-based |
+| **[Chargezen Concierge](https://chargezen.com/concierge)** | Commercial | Self-serve inbound & outbound AI voice (25 langs), phone numbers/porting, SMS, WhatsApp, email, chat & unified human inbox ($20/mo Starter, $199/mo Pro) |
 
 ## 💬 Messaging Platforms
 
